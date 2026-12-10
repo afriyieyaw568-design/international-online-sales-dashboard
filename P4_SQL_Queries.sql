@@ -4,8 +4,6 @@
 -- Learning Repository. https://doi.org/10.24432/C5BW33 (CC BY 4.0)
 -- Table: Intl_Sales (imported from Intl_Sales.csv)
 -- Column names with spaces need "double quotes", e.g. "Line Sales".
--- Run ONE query at a time: click inside it, then Cmd + Return
--- (or select the query and press the play button / Cmd + R).
 -- =====================================================================
 
 -- Q1. Look at the first 10 rows.
